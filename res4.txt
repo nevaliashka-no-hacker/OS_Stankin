@@ -1,0 +1,5 @@
+demon@satan:~/Desktop$ sudo ./disk_check.sh 
+[sudo] пароль для demon: 
+MOUNTPOINT                     USED%  STATUS    
+------------------------------ -----  ----------
+/                              43%    OK       
