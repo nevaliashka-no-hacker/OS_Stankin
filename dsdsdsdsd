@@ -1,0 +1,3 @@
+sudo DEFAULT_PASS='S3cr3t!' ./create_users.sh users.csv
+sudo ./disk_check.sh 
+
